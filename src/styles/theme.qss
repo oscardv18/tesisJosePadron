@@ -1,0 +1,234 @@
+/* 
+   Vitalis Desktop Design System (Fundación Creando Mi Vida)
+   Color Palette extracted:
+    Primary: #016064
+    Primary Container: #2c797d
+    Surface: #f8fafb
+    Surface Container: #eceeef
+    Surface Container High: #e6e8e9
+    Surface Container Highest: #e1e3e4
+    Surface Container Lowest: #ffffff
+    On Surface Variant: #3e494a
+    Outline Variant (Ghost Border): #bdc9ca
+    Error Container: #ffdad6
+*/
+
+/* --- Base QWidget --- */
+QWidget {
+    font-family: "Inter", "Manrope", sans-serif;
+    color: #191c1d; 
+    font-size: 14px;
+}
+
+/* --- QMainWindow / Main Background --- */
+QMainWindow, QDialog {
+    background-color: #f8fafb; /* surface */
+}
+
+/* --- Headers and Displays --- */
+QLabel#lbl_headline, QLabel#lbl_display {
+    font-family: "Manrope";
+    color: #191c1d;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+QLabel#lbl_subtitle {
+    font-size: 16px;
+    color: #3e494a; /* on_surface_variant */
+    padding-bottom: 24px;
+}
+
+/* --- Contenedores y Tarjetas --- */
+QWidget#container_card {
+    background-color: #ffffff; /* surface_container_lowest */
+    border-radius: 12px;
+}
+
+QWidget#container_low {
+    background-color: #f2f4f5; /* surface_container_low */
+    border-radius: 12px;
+}
+
+/* --- No-Line Rule: Evitar bordes sólidos de 1px a favor de cambios tonales --- */
+
+/* --- Inputs (QLineEdits y Text areas) --- */
+QLineEdit {
+    background-color: #e1e3e4; /* surface_container_highest */
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 14px;
+    color: #191c1d;
+}
+
+QLineEdit:focus {
+    /* 2px glow using primary a baja opacidad o primary puro según spec: 
+       "Active State: A 2px Glow using primary at 20% opacity. No heavy stroke." */
+    border: 2px solid rgba(1, 96, 100, 0.4);
+    background-color: #ffffff;
+}
+
+/* --- Formularios (Labels) --- */
+QLabel.lbl_form {
+    font-size: 11px;  /* label-md */
+    color: #3e494a;   /* on_surface_variant */
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+/* --- Botones Principales --- */
+QPushButton {
+    background-color: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0, stop: 0 #016064, stop: 1 #2c797d);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    /* On hover shift to primary_fixed (#a6eff3) with on_primary_fixed (#002021) text */
+    background-color: #a6eff3;
+    color: #002021;
+}
+
+QPushButton:pressed {
+    background-color: #8ad3d7; /* primary_fixed_dim */
+    color: #002021;
+}
+
+/* Links */
+QPushButton#btn_link {
+    background-color: transparent;
+    color: #016064;
+    padding: 0px;
+    font-weight: normal;
+}
+QPushButton#btn_link:hover {
+    color: #2c797d;
+    text-decoration: underline;
+    background-color: transparent;
+}
+
+/* --- Sidebar --- */
+QWidget#sidebar {
+    background-color: #f2f4f5; /* surface_container_low */
+    border-right: none;
+}
+
+QLabel#sidebar_brand {
+    font-family: "Manrope";
+    font-size: 20px;
+    font-weight: bold;
+    color: #4c616c; /* secondary */
+}
+
+QPushButton#sidebar_btn, QPushButton#sidebar_btn_active {
+    background-color: transparent;
+    color: #3e494a;
+    text-align: left;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+QPushButton#sidebar_btn:hover {
+    background-color: #e1e3e4; /* surface_container_highest */
+}
+
+QPushButton#sidebar_btn_active {
+    background-color: #ffffff; /* surface_container_lowest */
+    color: #016064; /* primary */
+    font-weight: bold;
+}
+
+QPushButton#sidebar_btn_logout {
+    background-color: transparent;
+    color: #ba1a1a; /* error */
+    text-align: left;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+QPushButton#sidebar_btn_logout:hover {
+    background-color: #ffdad6; /* error_container */
+}
+
+/* --- DataGrid --- */
+QTableWidget#table_patients {
+    background-color: #ffffff;
+    alternate-background-color: #f8fafb;
+    border: none;
+    gridline-color: transparent;
+    font-size: 13px;
+    color: #191c1d;
+}
+
+QHeaderView::section {
+    background-color: #f8fafb;
+    color: #3e494a;
+    padding: 8px;
+    border: none;
+    border-bottom: 2px solid #eceeef;
+    font-family: "Inter", sans-serif;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+QTableWidget::item {
+    border-bottom: 1px solid #f2f4f5;
+    padding: 10px;
+}
+
+QTableWidget::item:selected {
+    background-color: #cfe6f2; /* secondary_container */
+    color: #071e27;
+}
+
+/* --- Modals / Bright Surface --- */
+QDialog#modal_bright {
+    background-color: #f8fafb;
+}
+
+/* --- Expanded Inputs (Formularios clínicos) --- */
+QComboBox, QDateEdit, QTextEdit {
+    background-color: #e1e3e4;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 14px;
+    color: #191c1d;
+}
+
+QComboBox:focus, QDateEdit:focus, QTextEdit:focus {
+    border: 2px solid rgba(1, 96, 100, 0.4); /* Glow primario */
+    background-color: #ffffff;
+}
+
+QComboBox::drop-down {
+    border: none;
+}
+
+/* --- Botones Secundarios --- */
+QPushButton#btn_secondary {
+    background-color: #eceeef; /* surface_container */
+    color: #016064; /* primary */
+    font-weight: 600;
+}
+QPushButton#btn_secondary:hover {
+    background-color: #e1e3e4; /* surface_container_highest */
+}
+
+/* --- Medical Chips --- */
+QLabel.chip_secondary {
+    background-color: #cfe6f2; /* secondary_container */
+    color: #071e27; /* on_secondary_fixed */
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-right: 8px;
+}

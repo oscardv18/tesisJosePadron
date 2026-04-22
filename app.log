@@ -1,0 +1,9 @@
+2026-04-21 16:27:47,292 - INFO - Usuario administrador configurado con cédula: 12345678
+2026-04-21 16:27:47,293 - INFO - Catálogo de medicamentos de ejemplo agregado
+2026-04-21 16:27:47,296 - INFO - Base de datos inicializada y tablas creadas exitosamente.
+2026-04-21 20:37:11,522 - INFO - Columna 'telefono' agregada a pacientes
+2026-04-21 20:37:11,525 - INFO - Columna 'email' agregada a pacientes
+2026-04-21 20:37:11,611 - INFO - Usuario administrador configurado con cédula: 12345678
+2026-04-21 20:37:11,611 - INFO - Base de datos inicializada y tablas creadas exitosamente.
+2026-04-21 20:51:16,649 - INFO - Usuario administrador configurado con cédula: 12345678
+2026-04-21 20:51:16,649 - INFO - Base de datos inicializada y tablas creadas exitosamente.
